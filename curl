@@ -1,0 +1,1 @@
+curl --location-trusted -u "your_ldap_id:your_access_token" "https://internet-sso.iitb.ac.in/login.php" > /dev/null 2>&1
